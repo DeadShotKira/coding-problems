@@ -1,0 +1,12 @@
+{
+  "title" : "Container With Most Water",
+  "platform" : "LeetCode",
+  "problemUrl" : "https://leetcode.com/problems/container-with-most-water/",
+  "difficulty" : "MEDIUM",
+  "language" : "Java",
+  "topics" : [ "Array", "Greedy", "Two Pointers" ],
+  "timeComplexity" : null,
+  "spaceComplexity" : null,
+  "solvedDate" : "2026-12-16",
+  "source" : "GreenGrid"
+}
