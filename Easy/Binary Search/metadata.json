@@ -1,0 +1,12 @@
+{
+  "title" : "Binary Search",
+  "platform" : "LeetCode",
+  "problemUrl" : "https://leetcode.com/problems/binary-search/",
+  "difficulty" : "EASY",
+  "language" : "Java",
+  "topics" : [ "Array", "Binary Search" ],
+  "timeComplexity" : null,
+  "spaceComplexity" : null,
+  "solvedDate" : "2026-12-16",
+  "source" : "GreenGrid"
+}
